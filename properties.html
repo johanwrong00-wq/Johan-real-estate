@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Properties | Johan Real Estate</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <h2>JOHAN <span>REAL ESTATE</span></h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="properties.html" class="active">Properties</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- PAGE BANNER -->
+
+<section class="page-banner">
+
+    <h1>Our Properties</h1>
+
+    <p>
+        Explore beautiful houses, luxury villas
+        and modern apartments.
+    </p>
+
+</section>
+
+
+<!-- PROPERTY SEARCH AND LISTINGS -->
+
+<section class="section">
+
+    <h2>Find Your Perfect Property</h2>
+
+    <p class="section-subtitle">
+        Search and filter available properties
+        according to your preferences and budget.
+    </p>
+
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+        <input
+            type="text"
+            id="property-search"
+            placeholder="Search by name or location"
+        >
+
+        <select id="property-status">
+
+            <option value="">All Status</option>
+            <option value="sale">For Sale</option>
+            <option value="rent">For Rent</option>
+
+        </select>
+
+
+        <select id="property-type">
+
+            <option value="">All Types</option>
+            <option value="house">House</option>
+            <option value="villa">Villa</option>
+            <option value="apartment">Apartment</option>
+
+        </select>
+
+
+        <input
+            type="number"
+            id="min-price"
+            placeholder="Minimum ETB"
+        >
+
+        <input
+            type="number"
+            id="max-price"
+            placeholder="Maximum ETB"
+        >
+
+        <button id="filter-button" class="btn">
+            Search Properties
+        </button>
+
+        <button id="reset-filters" class="btn reset-btn">
+            Reset Filters
+        </button>
+
+    </div>
+
+
+    <!-- RESULTS -->
+
+    <p id="results-count"></p>
+
+    <p id="no-properties" hidden>
+        No matching properties found.
+        Try changing your search filters.
+    </p>
+
+
+    <!-- PROPERTY CARDS -->
+
+    <div id="all-properties" class="property-grid"></div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>JOHAN REAL ESTATE</h3>
+
+    <p>
+        Your trusted partner in finding beautiful properties.
+    </p>
+
+    <p>
+        &copy; <span id="year"></span>
+        Johan Real Estate. All rights reserved.
+    </p>
+
+</footer>
+
+
+<!-- WHATSAPP -->
+
+<a href="#" class="whatsapp" data-whatsapp>
+    WhatsApp
+</a>
+
+
+<script src="Script.js" defer></script>
+
+</body>
+</html>
