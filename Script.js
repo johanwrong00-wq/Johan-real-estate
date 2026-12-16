@@ -28,12 +28,12 @@ const properties = [
         bedrooms: 3,
         bathrooms: 2,
         area: 180,
-        image: "images/house1.jpg",
+        image: "house1.jpg",
         gallery: [
-            "images/house1.jpg",
-            "images/kitchens.jpg",
-            "images/bedrooms.jpg",
-            "images/gardens.jpg"
+            "house1.jpg",
+            "kitchens.jpg",
+            "bedrooms.jpg",
+            "gardens.jpg"
         ]
     },
     {
@@ -48,9 +48,9 @@ const properties = [
         area: 160,
         image: "images/house2.jpg",
         gallery: [
-            "images/house2.jpg",
-            "images/kitchens.jpg",
-            "images/bathrooms.jpg"
+            "house2.jpg",
+            "kitchens.jpg",
+            "bathrooms.jpg"
         ]
     },
     {
@@ -63,13 +63,13 @@ const properties = [
         bedrooms: 4,
         bathrooms: 3,
         area: 300,
-        image: "images/villa2.jpg",
+        image: "villa2.jpg",
         gallery: [
-            "images/villa2.jpg",
-            "images/kitchens.jpg",
-            "images/bedrooms.jpg",
-            "images/bathrooms.jpg",
-            "images/gardens.jpg"
+            "villa2.jpg",
+            "kitchens.jpg",
+            "bedrooms.jpg",
+            "bathrooms.jpg",
+            "gardens.jpg"
         ]
     },
     {
@@ -82,12 +82,12 @@ const properties = [
         bedrooms: 2,
         bathrooms: 1,
         area: 95,
-        image: "images/apartments2.jpg",
+        image: "apartments2.jpg",
         gallery: [
-            "images/apartments2.jpg",
-            "images/kitchens.jpg",
-            "images/bedrooms.jpg",
-            "images/bathrooms.jpg"
+            "apartments2.jpg",
+            "kitchens.jpg",
+            "bedrooms.jpg",
+            "bathrooms.jpg"
         ]
     }
 ];
